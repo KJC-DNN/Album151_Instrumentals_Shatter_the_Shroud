@@ -22,5 +22,5 @@ Fourteen instrumental tracks for Album 151. No vocals. The Book remains. Open sk
 
 # Published
 1. GitHub: https://github.com/Album151_Instrumentals_Shatter_the_Shroud/releases/tag/151.0.0
-2. Archive:
+2. Archive: Upload in progress — link will be added here.
 3. Zenodo: https://doi.org/10.5281/zenodo.25628261
